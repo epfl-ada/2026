@@ -53,6 +53,7 @@ We strongly recommend that you set up this environment and use it for the exam. 
 - Your laptop stays closed and in your bag during the written part.
 
 **Coding part:** 16:15 to 18:15 (CET)
+- The total is scaled to 30 points.
 - You may open your laptop only once all MCQ sheets have been collected and the coding part has started.
 - After 18:15 you have 15 more minutes, until 18:30, **only** to submit your notebook.
 
