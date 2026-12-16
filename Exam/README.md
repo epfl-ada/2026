@@ -92,7 +92,7 @@ Complete the following steps before the exam for a smooth experience on the day:
 
 ## Questions During the Exam
 
-During the exam, we will use this [Google document](TODO-announcements-doc-link) to post clarifications or corrections to the questions (live updates). Check it regularly for the latest updates.
+During the exam, we will use this [Google document](https://docs.google.com/document/d/14hBQge-TroEyEpGWYQUpgrArHSF7z-4-QpdsUIU7g-E/edit?usp=sharing) to post clarifications or corrections to the questions (live updates). Check it regularly for the latest updates.
 To be efficient and fair, we will not reply to individual questions directly. Instead, we will address common questions in this document if they are relevant to a larger audience.
 
 *Note: For sharing documents with more than 100 viewers, Google recommends publishing them to the Web (details [here](https://support.google.com/a/users/answer/9308870?hl=en)). As a consequence, your browser may not update the document in real time, so refresh the page each time you check it for updates.*
