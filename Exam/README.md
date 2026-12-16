@@ -48,7 +48,7 @@ We strongly recommend that you set up this environment and use it for the exam. 
 **Exam date:** Tuesday, January 12th, 2027
 
 **Written part (MCQ):** 15:15 to 16:15 (CET)
-- 20 questions worth 5 marks each (100 marks in total, scaled to 30 points). Each question states whether it has a single correct answer or one or more correct answers. A question with one or more correct answers gives full marks only if you mark exactly the correct options, and 0 otherwise.
+- The total is scaled to 30 points.
 - You may bring one handwritten, double-sided A4 cheat sheet. No other material is allowed.
 - Your laptop stays closed and in your bag during the written part.
 
