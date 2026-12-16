@@ -88,7 +88,7 @@ Complete the following steps before the exam for a smooth experience on the day:
 2. Set up the [environment](#environment).
 3. Run all the cells of `exam_dryrun.ipynb` in Jupyter with your environment activated. If everything works, the last code cell prints **"Dry run successful!"** without any errors.
 4. Turn off all AI autocomplete in your editor (see [rule 5](#high-level-guidelines-and-rules)).
-5. Make sure you can open the [Google document](TODO-announcements-doc-link) with the *"Announcements"* section. We will use it to share announcements during the exam.
+5. Make sure you can open the [Google document](https://docs.google.com/document/d/14hBQge-TroEyEpGWYQUpgrArHSF7z-4-QpdsUIU7g-E/edit?usp=sharing) with the *"Announcements"* section. We will use it to share announcements during the exam.
 
 ## Questions During the Exam
 
