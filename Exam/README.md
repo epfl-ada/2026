@@ -11,7 +11,7 @@ The exam takes place on **Tuesday, January 12th, 2027, from 15:15 to 18:15**, an
 
 The questions and the data for the coding part will be made available here at 16:15 on the day of the exam.
 
-All the logistical details, rules, and guidelines for the exam are stated below. To iron out the critical logistics (setting up the environment, the rules, and submitting your notebook), we ask each of you to complete a dry run before the exam. See the [dry-run instructions](#dry-run-instructions) at the bottom of this document.
+All the logistical details, rules, and guidelines for the exam are stated below. To iron out the critical logistics (setting up the environment and knowing the rules), we ask each of you to complete a dry run before the exam. See the [dry-run instructions](#dry-run-instructions) at the bottom of this document.
 
 ## Environment
 
@@ -69,7 +69,6 @@ The rooms and the seating plan will be published on Ed by Tuesday, January 5th, 
    * Name your file "YourSCIPERNumber.ipynb". For example, if your SCIPER number is 123456, name your file `123456.ipynb`.
 * For students **without** an EPFL SCIPER number:
    * Name your file (in *title case*) "YourFirstName_YourLastName.ipynb". For example, if your first name is Abc and your last name is Xyz, name your file `Abc_Xyz.ipynb`.
-* Test the submission process with [the dry-run submission form](TODO-dry-run-form-link) to make sure that you can submit successfully.
 * If you face an urgent issue with the submission process, send your notebook to `TODO-contact-email@epfl.ch`. This is a last resort only, and we will penalize students who use it without a valid reason.
 
 **A few additional notes:**
@@ -89,7 +88,6 @@ Complete the following steps before the exam for a smooth experience on the day:
 3. Run all the cells of `exam_dryrun.ipynb` in Jupyter with your environment activated. If everything works, the last code cell prints **"Dry run successful!"** without any errors.
 4. Turn off all AI autocomplete in your editor (see [rule 5](#high-level-guidelines-and-rules)).
 5. Make sure you can open the [Google document](TODO-announcements-doc-link) with the *"Announcements"* section. We will use it to share announcements during the exam.
-6. Test the [submission](#submission) process by submitting your run `exam_dryrun.ipynb`, named as described above, with [the dry-run submission form](TODO-dry-run-form-link). Choose the "Send me a copy of my responses" option to receive an email confirmation.
 
 ## Questions During the Exam
 
